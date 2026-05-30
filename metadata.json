@@ -1,0 +1,6 @@
+{
+  "name": "초등 수학 학년별 게임",
+  "description": "초등학교 1학년부터 4학년까지 학년별 다양한 미션을 해결하며 재미있게 배우는 맞춤형 수학 게임 모음집입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
